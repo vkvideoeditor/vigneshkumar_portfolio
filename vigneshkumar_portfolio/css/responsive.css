@@ -1,0 +1,225 @@
+/* ==========================================================================
+   Vignesh Kumar — Video Editor Portfolio
+   Responsive Stylesheet
+   ========================================================================== */
+
+/* Large Laptops & Small Desktops (<= 1180px) */
+@media (max-width: 1180px) {
+  .portfolio-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .showreel-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workflow-timeline {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 2.5rem;
+  }
+
+  .workflow-timeline::before {
+    display: none;
+  }
+}
+
+/* Tablets & Small Laptops (<= 960px) */
+@media (max-width: 960px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .about-grid,
+  .contact-layout,
+  .tools-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .about-media {
+    max-width: 480px;
+  }
+
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card.is-wide {
+    grid-column: span 2;
+  }
+
+  /* Vertical Timeline on Mobile/Tablet */
+  .workflow-timeline {
+    grid-template-columns: 1fr;
+    gap: 0;
+    padding-left: 1.75rem;
+    border-left: 1px solid var(--border-strong);
+  }
+
+  .workflow-step {
+    padding-bottom: 2.25rem;
+    gap: 0.55rem;
+  }
+
+  .workflow-step:last-child {
+    padding-bottom: 0;
+  }
+
+  .step-marker {
+    height: auto;
+    margin-bottom: 0.15rem;
+  }
+
+  .step-num {
+    background-color: transparent;
+    padding-right: 0;
+  }
+
+  .step-node {
+    position: absolute;
+    left: -1.75rem;
+    top: 0.35rem;
+    transform: translateX(-50%);
+    margin-right: 0;
+  }
+
+  .workflow-step:hover .step-node {
+    transform: translateX(-50%) scale(1.2);
+  }
+}
+
+/* Mobile Devices (<= 640px) */
+@media (max-width: 640px) {
+  :root {
+    --nav-height: 72px;
+  }
+
+  .brand-divider,
+  .brand-name {
+    display: none;
+  }
+
+  .hero-top-meta {
+    flex-wrap: wrap;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .about-details-grid,
+  .form-grid,
+  .services-grid,
+  .showreel-strip {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item + .stat-item {
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .project-card.is-wide {
+    grid-column: span 1;
+  }
+
+  .showreel-card {
+    aspect-ratio: 4 / 3;
+    min-height: 300px;
+  }
+
+  .showreel-meta-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .contact-detail-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .contact-value {
+    text-align: left;
+  }
+
+  .contact-quick-actions .btn {
+    flex: 1 1 calc(50% - 0.4rem);
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .footer-top,
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .floating-top-btn {
+    right: 0.85rem;
+    bottom: 0.85rem;
+    width: 38px;
+    height: 38px;
+  }
+
+  .project-body {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .modal-footer {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .modal-footer .btn {
+    width: 100%;
+  }
+}
+
+/* Very Small Screens (<= 380px) */
+@media (max-width: 380px) {
+  .hero-title {
+    font-size: 2.35rem;
+  }
+
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .filter-btn {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .contact-quick-actions .btn {
+    flex: 1 1 100%;
+  }
+}

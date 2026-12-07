@@ -1,0 +1,817 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vignesh Kumar – Video Editor Portfolio</title>
+  <meta name="description" content="Portfolio of Vignesh Kumar, a freelance video editor from Dharmapuri, Tamil Nadu, India specializing in cinematic editing, YouTube videos, Instagram Reels, wedding films, and commercial edits.">
+  <meta name="keywords" content="Vignesh Kumar, Video Editor, Freelance Video Editor, Dharmapuri, DaVinci Resolve, CapCut, YouTube Video Editing, Instagram Reels Editing, Cinematic Video Editing">
+  <meta name="author" content="Vignesh Kumar">
+  <meta name="theme-color" content="#080808">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Vignesh Kumar – Video Editor Portfolio">
+  <meta property="og:description" content="Bringing stories to life through cinematic visuals, creative editing and powerful storytelling.">
+  <meta property="og:image" content="assets/images/hero-poster.jpg">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Inline SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='800' font-size='28'%3EVK%3C/text%3E%3Ccircle cx='51' cy='45' r='4' fill='%23FF5A1F'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Custom Cursor (desktop fine-pointer devices only) -->
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+  <!-- ==================================================
+       SECTION 1: NAVIGATION BAR
+       ================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Vignesh Kumar Home">
+        <span class="brand-mark">VK<span class="accent-dot">.</span></span>
+        <span class="brand-divider" aria-hidden="true">/</span>
+        <span class="brand-name">VIGNESH KUMAR</span>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active" data-section="home">HOME</a></li>
+          <li><a href="#about" class="nav-link" data-section="about">ABOUT</a></li>
+          <li><a href="#showreel" class="nav-link" data-section="showreel">SHOWREEL</a></li>
+          <li><a href="#portfolio" class="nav-link" data-section="portfolio">PORTFOLIO</a></li>
+          <li><a href="#services" class="nav-link" data-section="services">SERVICES</a></li>
+          <li><a href="#contact" class="nav-link" data-section="contact">CONTACT</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary nav-cta">HIRE ME</a>
+      </nav>
+
+      <button
+        type="button"
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (placed outside header so backdrop-filter never clips fixed height) -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link" data-section="home"><span>01</span>Home</a></li>
+        <li><a href="#about" class="mobile-nav-link" data-section="about"><span>02</span>About</a></li>
+        <li><a href="#showreel" class="mobile-nav-link" data-section="showreel"><span>03</span>Showreel</a></li>
+        <li><a href="#portfolio" class="mobile-nav-link" data-section="portfolio"><span>04</span>Portfolio</a></li>
+        <li><a href="#services" class="mobile-nav-link" data-section="services"><span>05</span>Services</a></li>
+        <li><a href="#contact" class="mobile-nav-link" data-section="contact"><span>06</span>Contact</a></li>
+      </ul>
+      <div class="mobile-drawer-footer">
+        <a href="#contact" class="btn btn-primary btn-full mobile-cta">Hire Me</a>
+        <div class="mobile-meta">
+          <span>Dharmapuri, Tamil Nadu, India</span>
+          <a href="mailto:vigneshkumar5582@gmail.com">vigneshkumar5582@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ==================================================
+         SECTION 2: CINEMATIC HERO
+         ================================================== -->
+    <section class="hero-section" id="home" aria-label="Introduction">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/images/hero-poster.jpg"
+          alt="Dark cinematic film production studio camera lens with warm amber rim light"
+          class="hero-bg-image"
+          id="heroParallaxImage"
+        >
+        <div class="hero-overlay"></div>
+        <div class="hero-vignette"></div>
+        <div class="hero-grain"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top-meta reveal-hero">
+          <div class="location-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>DHARMAPURI, INDIA</span>
+          </div>
+          <span class="hero-timecode" aria-hidden="true">24FPS // REC</span>
+        </div>
+
+        <div class="hero-main">
+          <p class="hero-kicker reveal-hero">Professional Video Editor <span class="kicker-sep" aria-hidden="true">|</span> Freelance Creative</p>
+          <h1 class="hero-title reveal-hero">
+            <span class="title-line">TURNING FRAMES</span>
+            <span class="title-line">INTO <span class="text-accent">STORIES.</span></span>
+          </h1>
+          <p class="hero-description reveal-hero">
+            Bringing stories to life through cinematic visuals, creative editing and powerful storytelling.
+          </p>
+
+          <div class="hero-actions reveal-hero">
+            <a href="#portfolio" class="btn btn-primary">
+              <span>EXPLORE MY WORK</span>
+              <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14M13 5l7 7-7 7"/>
+              </svg>
+            </a>
+            <button type="button" class="btn btn-secondary" id="heroWatchShowreelBtn">
+              <svg class="btn-icon-play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <polygon points="6,4 20,12 6,20"/>
+              </svg>
+              <span>WATCH SHOWREEL</span>
+            </button>
+            <a href="#contact" class="btn btn-ghost">HIRE ME</a>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+          <span class="scroll-text">SCROLL</span>
+          <span class="scroll-track" aria-hidden="true">
+            <span class="scroll-thumb"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 3: ABOUT ME
+         ================================================== -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 // ABOUT ME</span>
+          <h2 class="section-title">BEHIND EVERY FRAME, THERE'S A STORY.</h2>
+        </div>
+
+        <div class="about-grid">
+          <!-- PROFILE PHOTO: Replace assets/images/profile.jpg with your own portrait later -->
+          <div class="about-media reveal">
+            <div class="profile-frame" id="profileFrame">
+              <span class="frame-corner tl" aria-hidden="true"></span>
+              <span class="frame-corner tr" aria-hidden="true"></span>
+              <span class="frame-corner bl" aria-hidden="true"></span>
+              <span class="frame-corner br" aria-hidden="true"></span>
+
+              <img
+                src="assets/images/vigneshkumarphoto.jpeg"
+                alt="Vignesh Kumar profile photograph placeholder — replace assets/images/profile.jpg"
+                class="profile-image"
+                id="profilePhoto"
+                loading="lazy"
+              >
+
+              <div class="profile-fallback" id="profileFallback" hidden>
+                <span class="fallback-monogram">VK<span class="accent-dot">.</span></span>
+                <span class="fallback-label">PROFILE PHOTO PLACEHOLDER</span>
+                <span class="fallback-hint">Replace assets/images/profile.jpg</span>
+              </div>
+
+              <div class="profile-caption">
+                <div class="availability-badge">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  <span>Available for Freelance Projects</span>
+                </div>
+                <span class="profile-location">Dharmapuri, Tamil Nadu, India</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <div class="about-identity">
+              <span class="identity-name">Vignesh Kumar</span>
+              <span class="identity-role">Professional Video Editor · Freelance Video Editor</span>
+            </div>
+
+            <div class="about-bio">
+              <p>
+                I'm Vignesh Kumar, a passionate Freelance Video Editor who loves turning raw footage into creative and engaging videos. I specialize in cinematic editing, social media content, YouTube videos, and promotional edits. My goal is to bring every client's vision to life through creativity, quality, and storytelling.
+              </p>
+              <p class="about-philosophy">
+                Let's create something amazing together!
+              </p>
+            </div>
+
+            <div class="about-details-grid">
+              <div class="detail-item">
+                <span class="detail-label">LOCATION</span>
+                <span class="detail-value">Dharmapuri, Tamil Nadu, India</span>
+              </div>
+              <div class="detail-item">
+                <span class="detail-label">STATUS</span>
+                <span class="detail-value">Freelance Video Editor</span>
+              </div>
+            </div>
+
+            <!-- Verified Statistics Only -->
+            <div class="stats-bar" aria-label="Verified career summary">
+              <div class="stat-item">
+                <span class="stat-value">08</span>
+                <span class="stat-label">Completed Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">Freelance</span>
+                <span class="stat-label">Video Editor</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-value">02</span>
+                <span class="stat-label">Editing Tools</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 4: FEATURED SHOWREEL
+         ================================================== -->
+    <section class="section showreel-section" id="showreel">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">02 // FEATURED SHOWREEL</span>
+            <h2 class="section-title">MY CREATIVE WORLD.</h2>
+          </div>
+          <p class="section-subtitle">
+            Watch the featured YouTube video and inspect selected Instagram Reels directly in the cinema player or on their native platforms.
+          </p>
+        </div>
+
+        <div class="showreel-stage reveal">
+          <div class="showreel-card" id="mainShowreelTrigger" role="button" tabindex="0" aria-label="Play Featured Showreel in modal">
+            <img
+              src="assets/images/projects/project-09.jpg"
+              alt="Featured YouTube video thumbnail for Vignesh Kumar Showreel"
+              class="showreel-poster"
+              id="showreelPosterImg"
+              loading="lazy"
+            >
+            <div class="showreel-overlay"></div>
+
+            <div class="showreel-meta-top">
+              <span class="media-badge">YOUTUBE FEATURE // 16:9</span>
+              <span class="media-code">ID: fo3bOVQvKXU</span>
+            </div>
+
+            <div class="showreel-center">
+              <span class="play-btn-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <polygon points="7,5 19,12 7,19"/>
+                </svg>
+              </span>
+              <span class="play-caption">PLAY FEATURED VIDEO</span>
+            </div>
+
+            <div class="showreel-meta-bottom">
+              <div>
+                <h3 class="showreel-item-title">Project 09 — YouTube Feature</h3>
+                <p class="showreel-item-note">Opens embedded YouTube player without auto-playing audio</p>
+              </div>
+              <a
+                href="https://youtu.be/fo3bOVQvKXU?si=z9BPxXzDbMdBKMWx"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-sm showreel-external-link"
+                aria-label="Watch featured YouTube video on YouTube"
+              >
+                Watch on YouTube
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M7 17L17 7M7 7h10v10"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Reel Strip -->
+          <div class="showreel-strip" id="showreelStrip" aria-label="Featured Instagram Reels quick select">
+            <!-- Populated cleanly via js/script.js from PORTFOLIO_CONFIG -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 5: MY PORTFOLIO
+         ================================================== -->
+    <section class="section portfolio-section" id="portfolio">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">03 // MY PORTFOLIO</span>
+            <h2 class="section-title">SELECTED WORKS.</h2>
+          </div>
+          <p class="section-subtitle">
+            8 completed projects delivered with 9 curated portfolio video samples across Instagram Reels and YouTube.
+          </p>
+        </div>
+
+        <div class="portfolio-controls reveal">
+          <div class="filter-bar" role="tablist" aria-label="Filter portfolio works by category">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button type="button" class="filter-btn" data-filter="instagram" role="tab" aria-selected="false">Instagram Reels</button>
+            <button type="button" class="filter-btn" data-filter="youtube" role="tab" aria-selected="false">YouTube</button>
+            <button type="button" class="filter-btn" data-filter="cinematic" role="tab" aria-selected="false">Cinematic</button>
+            <button type="button" class="filter-btn" data-filter="promotional" role="tab" aria-selected="false">Promotional</button>
+          </div>
+          <div class="portfolio-count" id="portfolioCount" aria-live="polite">
+            Showing 9 of 9 samples
+          </div>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid">
+          <!-- Rendered dynamically from js/portfolio.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 6: SERVICES
+         ================================================== -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">04 // SERVICES</span>
+            <h2 class="section-title">WHAT I CREATE.</h2>
+          </div>
+          <p class="section-subtitle">
+            Focused post-production services built around pacing, clarity, color, and story.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">01</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2.5" y="5" width="19" height="14" rx="2"/>
+                  <polygon points="10,9 16,12 10,15" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-title">YouTube Video Editing</h3>
+            <p class="service-desc">Structured pacing, clean B-roll integration, motion callouts, and retention-focused storytelling tailored for creators and channels.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">02</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="6" y="2.5" width="12" height="19" rx="2"/>
+                  <line x1="6" y1="7" x2="18" y2="7"/>
+                  <polygon points="10.5,11 15,13.5 10.5,16" fill="currentColor" stroke="none"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-title">Instagram Reels Editing</h3>
+            <p class="service-desc">High-impact 9:16 vertical cuts synced to rhythm, dynamic captions, and crisp visual hooks built for mobile audiences.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">03</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <rect x="2.5" y="4.5" width="19" height="15"/>
+                  <line x1="2.5" y1="8.5" x2="21.5" y2="8.5"/>
+                  <line x1="2.5" y1="15.5" x2="21.5" y2="15.5"/>
+                  <line x1="7" y1="4.5" x2="7" y2="8.5"/>
+                  <line x1="17" y1="4.5" x2="17" y2="8.5"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-title">Cinematic Video Editing</h3>
+            <p class="service-desc">Atmospheric narrative assembly, thoughtful sound design, and film-inspired color grading that elevates mood and emotion.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">04</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <circle cx="9.5" cy="12" r="5"/>
+                  <circle cx="14.5" cy="12" r="5"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-title">Wedding Film Editing</h3>
+            <p class="service-desc">Heartfelt wedding highlights and full-ceremony edits that preserve genuine moments, vows, and celebratory energy.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">05</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/>
+                  <path d="M16 8.5a5 5 0 0 1 0 7"/>
+                  <path d="M18.8 6a8.5 8.5 0 0 1 0 12"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-title">Commercial Advertisement Editing</h3>
+            <p class="service-desc">Sharp product showcases and promotional edits designed to communicate brand value clearly within the first few seconds.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-top">
+              <span class="service-num">06</span>
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                  <polygon points="13,2 4,14 11,14 10,22 20,10 13,10"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="service-title">Short-form Content Editing</h3>
+            <p class="service-desc">Consistent, scroll-stopping short-form videos crafted for social feeds, teasers, and fast-turnaround creator workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 7: SOFTWARE AND CREATIVE TOOLS
+         ================================================== -->
+    <section class="section tools-section" id="tools">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">05 // SOFTWARE &amp; TOOLS</span>
+            <h2 class="section-title">TOOLS BEHIND THE CREATIVITY.</h2>
+          </div>
+          <p class="section-subtitle">
+            Dedicated post-production software used across narrative, color, and short-form editing.
+          </p>
+        </div>
+
+        <div class="tools-showcase">
+          <article class="tool-card reveal">
+            <div class="tool-badge" aria-hidden="true">
+              <span class="tool-monogram">DR</span>
+            </div>
+            <div class="tool-info">
+              <span class="tool-tag">COLOR GRADING &amp; FINISHING</span>
+              <h3 class="tool-name">DaVinci Resolve</h3>
+              <p class="tool-desc">Precision multi-track timeline editing, cinematic color grading, node-based look development, and Fairlight audio finishing.</p>
+            </div>
+          </article>
+
+          <article class="tool-card reveal">
+            <div class="tool-badge" aria-hidden="true">
+              <span class="tool-monogram">CC</span>
+            </div>
+            <div class="tool-info">
+              <span class="tool-tag">SHORT-FORM &amp; SOCIAL CUTS</span>
+              <h3 class="tool-name">CapCut</h3>
+              <p class="tool-desc">Fast-paced vertical assembly, rhythmic beat cuts, clean kinetic captions, and social-first Reel formatting.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 8: CREATIVE WORKFLOW
+         ================================================== -->
+    <section class="section workflow-section" id="workflow">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">06 // CREATIVE WORKFLOW</span>
+          <h2 class="section-title">FROM IDEA TO FINAL FRAME.</h2>
+        </div>
+
+        <ol class="workflow-timeline">
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">01</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Understand the Vision</h3>
+            <p class="step-desc">Align on goals, target audience, footage format, reference mood, and delivery timeline.</p>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">02</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Plan the Story</h3>
+            <p class="step-desc">Review raw footage, select standout moments, and map the narrative arc and pacing structure.</p>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">03</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Edit &amp; Refine</h3>
+            <p class="step-desc">Assemble cuts, weave B-roll, tighten rhythm, and shape transitions so every second earns attention.</p>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">04</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Color &amp; Sound</h3>
+            <p class="step-desc">Balance exposure, apply cinematic color grading, layer sound effects, and master clean audio levels.</p>
+          </li>
+
+          <li class="workflow-step reveal">
+            <div class="step-marker">
+              <span class="step-num">05</span>
+              <span class="step-node" aria-hidden="true"></span>
+            </div>
+            <h3 class="step-title">Final Delivery</h3>
+            <p class="step-desc">Export in platform-optimized aspect ratios and high-bitrate masters ready for immediate publishing.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 9: TESTIMONIALS
+         ================================================== -->
+    <section class="section testimonials-section" id="testimonials">
+      <div class="container">
+        <div class="section-header section-header-split reveal">
+          <div>
+            <span class="section-eyebrow">07 // TESTIMONIALS</span>
+            <h2 class="section-title">WORDS FROM CLIENTS.</h2>
+          </div>
+          <div class="slider-controls" aria-label="Testimonial slider controls">
+            <button type="button" class="slider-btn" id="prevTestimonialBtn" aria-label="Previous testimonial slot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M19 12H5M11 6l-6 6 6 6"/>
+              </svg>
+            </button>
+            <button type="button" class="slider-btn" id="nextTestimonialBtn" aria-label="Next testimonial slot">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="testimonial-slider reveal" id="testimonialSlider" aria-roledescription="carousel" aria-label="Client testimonials">
+          <div class="testimonial-track" id="testimonialTrack">
+            <!-- Populated from js/portfolio.js with clearly marked editable slots -->
+          </div>
+          <div class="slider-dots" id="testimonialDots" role="tablist" aria-label="Testimonial slide indicators"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================
+         SECTION 10: CONTACT / HIRE ME
+         ================================================== -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">08 // CONTACT</span>
+            <h2 class="section-title">LET'S CREATE SOMETHING AMAZING.</h2>
+            <p class="contact-lead">
+              Have a project in mind? Let's turn your ideas into engaging visual stories.
+            </p>
+
+            <div class="contact-cards">
+              <a href="mailto:vigneshkumar5582@gmail.com" class="contact-detail-row">
+                <span class="contact-label">EMAIL</span>
+                <span class="contact-value">vigneshkumar5582@gmail.com</span>
+              </a>
+              <a href="tel:+918807051164" class="contact-detail-row">
+                <span class="contact-label">PHONE</span>
+                <span class="contact-value">+91 8807051164</span>
+              </a>
+              <div class="contact-detail-row">
+                <span class="contact-label">LOCATION</span>
+                <span class="contact-value">Dharmapuri, Tamil Nadu, India</span>
+              </div>
+            </div>
+
+            <div class="contact-quick-actions" aria-label="Direct contact and social links">
+              <a href="mailto:vigneshkumar5582@gmail.com" class="btn btn-primary">Send Email</a>
+              <a href="https://wa.me/918807051164" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp</a>
+              <a href="https://www.instagram.com/vk_videoeditor?dmpr=ZjBkdmt6eWZvYTZl" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm">Instagram</a>
+              <a href="https://youtube.com/@vktamilvignesh?si=hmZLULQKl2KNIbb0" target="_blank" rel="noopener noreferrer" class="btn btn-outline-sm">YouTube</a>
+            </div>
+          </div>
+
+          <div class="contact-form-wrap reveal">
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="fullName">Full Name <span class="req">*</span></label>
+                  <input type="text" id="fullName" name="fullName" placeholder="Your full name" autocomplete="name" required>
+                  <span class="field-error" id="fullNameError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="emailAddress">Email Address <span class="req">*</span></label>
+                  <input type="email" id="emailAddress" name="emailAddress" placeholder="you@example.com" autocomplete="email" required>
+                  <span class="field-error" id="emailAddressError" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-grid">
+                <div class="form-field">
+                  <label for="projectType">Project Type <span class="req">*</span></label>
+                  <select id="projectType" name="projectType" required>
+                    <option value="">Select a service</option>
+                    <option value="YouTube Video Editing">YouTube Video Editing</option>
+                    <option value="Instagram Reels Editing">Instagram Reels Editing</option>
+                    <option value="Cinematic Video Editing">Cinematic Video Editing</option>
+                    <option value="Wedding Film Editing">Wedding Film Editing</option>
+                    <option value="Commercial Advertisement Editing">Commercial Advertisement Editing</option>
+                    <option value="Short-form Content Editing">Short-form Content Editing</option>
+                  </select>
+                  <span class="field-error" id="projectTypeError" role="alert"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="budget">Budget <span class="opt">(Optional)</span></label>
+                  <input type="text" id="budget" name="budget" placeholder="e.g. Budget range">
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="projectDetails">Project Details <span class="req">*</span></label>
+                <textarea id="projectDetails" name="projectDetails" rows="5" placeholder="Share footage details, video length, style references, and target delivery date..." required></textarea>
+                <span class="field-error" id="projectDetailsError" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" id="submitEmailBtn">Send Message</button>
+                <button type="button" class="btn btn-secondary" id="submitWhatsappBtn">Send via WhatsApp</button>
+              </div>
+
+              <p class="form-disclaimer">
+                Note: This is a static frontend portfolio. Submitting opens your email client or WhatsApp with your message pre-filled; no form data is stored on a server.
+              </p>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================================================
+       SECTION 11: FOOTER
+       ================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">VK<span class="accent-dot">.</span> VIGNESH KUMAR</span>
+          <p class="footer-tagline">Video Editor &amp; Visual Storyteller</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer Quick Navigation">
+          <a href="#home">HOME</a>
+          <a href="#about">ABOUT</a>
+          <a href="#showreel">SHOWREEL</a>
+          <a href="#portfolio">PORTFOLIO</a>
+          <a href="#services">SERVICES</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+
+        <div class="footer-links">
+          <a href="https://www.instagram.com/vk_videoeditor?dmpr=ZjBkdmt6eWZvYTZl" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+          <a href="https://youtube.com/@vktamilvignesh?si=hmZLULQKl2KNIbb0" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+          <a href="mailto:vigneshkumar5582@gmail.com">EMAIL</a>
+          <a href="tel:+918807051164">PHONE</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="currentYear"></span> Vignesh Kumar. All rights reserved.
+        </p>
+        <button type="button" class="footer-top-btn" id="footerBackToTop" aria-label="Back to top">
+          BACK TO TOP
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M12 19V5M5 12l7-7 7 7"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Button -->
+  <button type="button" class="floating-top-btn" id="backToTopBtn" aria-label="Scroll back to top" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <path d="M12 19V5M5 12l7-7 7 7"/>
+    </svg>
+  </button>
+
+  <!-- ==================================================
+       CINEMATIC VIDEO MODAL
+       ================================================== -->
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog" role="document">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span class="modal-eyebrow" id="modalPlatformLabel">VIDEO PREVIEW</span>
+          <h3 class="modal-title" id="modalTitle">Project</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="modal-nav-btn" id="modalPrevBtn" aria-label="Previous video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M15 18l-6-6 6-6"/>
+            </svg>
+          </button>
+          <button type="button" class="modal-nav-btn" id="modalNextBtn" aria-label="Next video">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M9 18l6-6-6-6"/>
+            </svg>
+          </button>
+          <button type="button" class="modal-close-btn" id="modalCloseBtn" aria-label="Close video modal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-stage" id="modalStage">
+          <!-- Loading state -->
+          <div class="modal-state modal-loading" id="modalLoading">
+            <div class="spinner" aria-hidden="true"></div>
+            <p>Loading embedded player...</p>
+          </div>
+
+          <!-- Player mount point -->
+          <div class="modal-player-wrap" id="modalPlayerWrap"></div>
+
+          <!-- Graceful error / embed blocked state -->
+          <div class="modal-state modal-error" id="modalError" hidden>
+            <p class="error-title">Embedded preview unavailable</p>
+            <p class="error-desc" id="modalErrorDesc">
+              This platform restricts inline embedding in your current browser session. Open the original video directly using the button below.
+            </p>
+          </div>
+        </div>
+
+        <!-- Optional local MP4 controls (hidden when using YouTube/Instagram embeds) -->
+        <div class="local-player-controls" id="localPlayerControls" hidden>
+          <button type="button" class="ctrl-btn" id="localPlayPauseBtn">Play</button>
+          <button type="button" class="ctrl-btn" id="localMuteBtn">Mute</button>
+          <input type="range" class="ctrl-seek" id="localSeekBar" min="0" max="100" value="0" aria-label="Video timeline">
+          <span class="ctrl-time" id="localTimeDisplay">00:00 / 00:00</span>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <p class="modal-note" id="modalNote">
+          Use Escape to close or arrows to switch between portfolio items.
+        </p>
+        <a
+          href="#"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn-primary"
+          id="modalExternalLink"
+        >
+          Watch External
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M7 17L17 7M7 7h10v10"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="js/portfolio.js" defer></script>
+  <script src="js/script.js" defer></script>
+</body>
+</html>
